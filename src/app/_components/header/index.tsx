@@ -38,8 +38,10 @@ const Header = () => {
               {/*<Link href={"https://ipd.nikan.hospital"} target={'_blank'}>
                 <Image src={"/images/flags/en.svg"} alt={"english"} width={30} height={26}></Image>
               </Link>*/}
-              <Link href={"https://ipd.nikan.hospital"} target={'_blank'}>
-                <span className={'bg-[#C3F5EB] px-5 py-0.5 font-semibold rounded text-[#545454]'}>Eng</span>
+              <Link href={"https://ipd.nikan.hospital"} target="_blank">
+                <span className="inline-flex items-center justify-center bg-[#C3F5EB] text-[#545454] font-semibold rounded-[3px] px-1 py-0.5 text-[11px] leading-tight lg:px-1.5 lg:py-0.5 lg:text-[15px]">
+                  IPD/En
+                </span>
               </Link>
             </div>
             <MenuDrawer />
